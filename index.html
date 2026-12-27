@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mirolla Wael | AI & Software Engineering Portfolio</title>
+    <title>Mirolla Wael | AI/ML Engineer Portfolio</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -175,10 +175,10 @@
                 </h1>
                 <p class="font-serif text-2xl md:text-3xl text-navy mb-5">Learning. Building. Becoming.</p>
                 <p class="font-sans text-lg md:text-xl text-muted font-medium mb-6 tracking-wide">
-                    AI & Backend Engineer • Lifelong Learner
+                    AI/ML Engineer • Lifelong Learner
                 </p>
                 <p class="font-sans text-base md:text-lg leading-relaxed text-navy mb-10 max-w-lg">
-                    I'm a Computer and Communication Engineering student at Alexandria University, graduating in 2027. I build software projects across AI, machine learning, and problem solving, while growing toward AI and backend engineering roles.
+                    I'm a Computer and Communication Engineering student at Alexandria University, graduating in 2027. I work hands-on with deep learning, computer vision, NLP, and LLM fine-tuning, and I'm looking for AI and ML engineer roles.
                 </p>
                 <div class="flex flex-wrap gap-4">
                     <a href="#work" class="px-8 py-3 bg-navy text-warm rounded-full font-medium hover:bg-accent transition-colors duration-300">Explore my work</a>
@@ -198,7 +198,7 @@
             
             <div class="prose prose-lg text-navy font-sans leading-relaxed space-y-6 md:text-lg">
                 <p>
-                    I'm a senior Computer and Communication Engineering student at Alexandria University, expected to graduate in 2027. I'm interested in the intersection of AI and software engineering, especially NLP, computer vision, and backend systems.
+                    I'm a senior Computer and Communication Engineering student at Alexandria University, expected to graduate in 2027. I specialize in artificial intelligence and machine learning, especially deep learning, computer vision, and NLP, on top of solid computer engineering foundations.
                 </p>
                 <p>
                     But engineering is only one part of who I am.
@@ -210,6 +210,26 @@
                     "Learning deeply, building thoughtfully, and making technology useful."
                 </p>
             </div>
+
+            <!-- Education & languages -->
+            <dl class="mt-12 pt-10 border-t border-borderLight grid grid-cols-1 md:grid-cols-2 gap-8 font-sans">
+                <div>
+                    <dt class="text-sm text-muted mb-1">Degree</dt>
+                    <dd class="text-navy leading-relaxed">Bachelor's in Computer and Communication Engineering, Alexandria University, 2027</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-muted mb-1">GPA</dt>
+                    <dd class="text-navy leading-relaxed">3.59 / 4.0</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-muted mb-1">Relevant coursework</dt>
+                    <dd class="text-navy leading-relaxed">Artificial Intelligence, Machine Learning, NLP, Computer Vision, Data Structures &amp; Algorithms, Databases</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-muted mb-1">Languages</dt>
+                    <dd class="text-navy leading-relaxed">Arabic (native), English (proficient), French (basic)</dd>
+                </div>
+            </dl>
         </div>
     </section>
 
@@ -217,34 +237,72 @@
         <div class="max-w-6xl mx-auto">
             <div class="mb-16 reveal">
                 <h2 class="font-serif text-4xl md:text-5xl mb-4 text-navy">Things I've built</h2>
-                <p class="font-sans text-muted text-lg max-w-2xl">Selected projects across software engineering, algorithms, natural language processing, and computer vision.</p>
+                <p class="font-sans text-muted text-lg max-w-2xl">Selected projects across NLP, LLM fine-tuning, computer vision, and applied machine learning.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-                <!-- Project 1: Connect Hub -->
-                <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow">
-                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
-                        <span class="text-muted/50 font-medium text-sm tracking-wide">CONNECT HUB</span>
+                <!-- Project 1: Masroofy (capstone) -->
+                <div class="project-card group reveal md:col-span-2 bg-white rounded-2xl p-6 md:p-8 border border-borderLight shadow-sm hover:shadow-md transition-shadow grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10">
+                    <div class="md:col-span-7">
+                        <p class="text-sm font-medium text-accent mb-2">Capstone project</p>
+                        <h3 class="font-serif text-2xl md:text-3xl font-medium mb-4 text-navy">Masroofy: Arabic SMS Transaction Extraction</h3>
+                        <div class="text-navy/80 text-sm md:text-base leading-relaxed space-y-4 mb-6">
+                            <p>Masroofy is an Egyptian personal-finance app built by a team. My part is the pipeline that classifies Arabic SMS messages and extracts the transaction details.</p>
+                            <p>It runs in two stages. A fine-tuned AraBERT gate decides whether a message is a transaction, then a MARBERT encoder with a 17-label BIO token head pulls out the amount, fee, balance, merchant, date, and more, alongside transaction-type and channel heads.</p>
+                            <p>I also built the benchmark harness, with a leak-free template split, swappable classifiers, bootstrap confidence intervals, and end-to-end record scoring.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Arabic NLP</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">AraBERT</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">MARBERT</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Token Classification</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Benchmarking</span>
+                        </div>
                     </div>
-                    <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Connect Hub</h3>
-                    <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        A software engineering project focused on building an application. Visit the repository for the current implementation, features, and setup instructions.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Software Engineering</span>
-                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Application Development</span>
-                    </div>
-                    <a href="https://github.com/mirollawa2l/Connect-Hub" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
+                    <dl class="md:col-span-5 bg-[#e2e0db]/40 rounded-xl p-6 md:p-8 flex flex-col justify-center gap-6">
+                        <div>
+                            <dd class="font-serif text-4xl text-navy">0.998</dd>
+                            <dt class="text-sm text-muted mt-1">Transaction-detection F1, with 0 missed transactions</dt>
+                        </div>
+                        <div>
+                            <dd class="font-serif text-4xl text-navy">0.922</dd>
+                            <dt class="text-sm text-muted mt-1">Transaction-type macro-F1</dt>
+                        </div>
+                        <div>
+                            <dd class="font-serif text-4xl text-navy">0.863</dd>
+                            <dt class="text-sm text-muted mt-1">End-to-end full-record F1</dt>
+                        </div>
+                        <p class="text-xs text-muted">Measured on a 2,200-SMS evaluation set.</p>
+                    </dl>
                 </div>
 
-                <!-- Project 2: Neural Machine Translation -->
+                <!-- Project 2: LLM Fine-Tuning &amp; Alignment for Python Code Generation -->
+                <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
+                        <span class="text-muted/50 font-medium text-sm tracking-wide">LLM FINE-TUNING</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium mb-3 text-navy">LLM Fine-Tuning &amp; Alignment for Python Code Generation</h3>
+                    <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
+                        Implemented SFT, QLoRA, and DPO workflows with PyTorch and Hugging Face, trained on instruction and preference datasets, and compared the performance trade-offs of each strategy.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">PyTorch</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Hugging Face</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">QLoRA</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">DPO</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">LLMs</span>
+                    </div>
+                    <a href="https://github.com/mirollawa2l/fft-sft-dpo-code-generation" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
+                </div>
+
+                <!-- Project 3: French-to-English Neural Machine Translation -->
                 <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow" style="transition-delay: 0.1s;">
                     <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
                         <span class="text-muted/50 font-medium text-sm tracking-wide">NEURAL MACHINE TRANSLATION</span>
                     </div>
                     <h3 class="font-serif text-2xl font-medium mb-3 text-navy">French-to-English Neural Machine Translation</h3>
                     <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        Implemented and compared a custom Transformer with an attention-based Bi-LSTM Seq2Seq model in PyTorch, including beam search and SacreBLEU evaluation.
+                        Built and compared a Transformer and an attention-based LSTM, covering the full pipeline: tokenization, preprocessing, beam search decoding, attention visualization, and SacreBLEU evaluation.
                     </p>
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
@@ -255,41 +313,63 @@
                     <a href="https://github.com/mirollawa2l/Bilingual-Translation-Transformer-LSTM" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
                 </div>
 
-                <!-- Project 3: Sudoku CSP Solver -->
+                <!-- Project 4: Pet Face Classification using CNN -->
                 <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow">
-                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
-                        <span class="text-muted/50 font-medium text-sm tracking-wide">SUDOKU CSP SOLVER</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Sudoku Constraint Satisfaction Solver</h3>
-                    <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        Built a Sudoku solver using constraint satisfaction techniques, including AC-3 and backtracking, with puzzle generation and a Pygame interface.
-                    </p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
-                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Constraint Satisfaction</span>
-                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Algorithms</span>
-                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Pygame</span>
-                    </div>
-                    <a href="https://github.com/mirollawa2l/Sudoko" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
-                </div>
-
-                <!-- Project 4: Pet Face CNN -->
-                <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow" style="transition-delay: 0.1s;">
                     <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
                         <span class="text-muted/50 font-medium text-sm tracking-wide">PET FACE CLASSIFICATION</span>
                     </div>
-                    <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Pet-Face-CNN</h3>
+                    <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Pet Face Classification using CNN</h3>
                     <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        Explored pet facial-expression classification using CNN models in PyTorch, with experiments involving custom architectures and transfer learning.
+                        Trained five CNN architectures from scratch to classify pet facial expressions, then benchmarked them against fine-tuned pre-trained networks. Fine-tuning reached the peak test accuracy of 52.6%.
                     </p>
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">PyTorch</span>
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">CNNs</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Transfer Learning</span>
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Computer Vision</span>
                     </div>
                     <a href="https://github.com/mirollawa2l/Pet-Face-CNN" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
                 </div>
+
+                <!-- Project 5: Smart Irrigation App -->
+                <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow" style="transition-delay: 0.1s;">
+                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
+                        <span class="text-muted/50 font-medium text-sm tracking-wide">SMART IRRIGATION</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Smart Irrigation App</h3>
+                    <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
+                        An end-to-end Streamlit app that predicts irrigation needs (low, medium, or high) from soil and environmental data. Compared Logistic Regression, Random Forest, and XGBoost, then deployed XGBoost for real-time inference.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Scikit-learn</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">XGBoost</span>
+                        <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Streamlit</span>
+                    </div>
+                    <a href="https://github.com/mirollawa2l/Smart-Irrigation-App" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
+                </div>
+            </div>
+
+            <!-- Other projects -->
+            <div class="mt-16 reveal">
+                <h3 class="font-serif text-2xl font-medium text-navy mb-4">Also on GitHub</h3>
+                <ul class="border-y border-borderLight divide-y divide-borderLight">
+                    <li class="py-5 flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8">
+                        <div>
+                            <h4 class="font-serif text-lg font-medium text-navy">Sudoku Constraint Satisfaction Solver</h4>
+                            <p class="text-navy/80 text-sm md:text-base leading-relaxed">A solver using AC-3 and backtracking, with puzzle generation and a Pygame interface.</p>
+                        </div>
+                        <a href="https://github.com/mirollawa2l/Sudoko" target="_blank" rel="noopener noreferrer" class="self-start md:self-auto shrink-0 text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
+                    </li>
+                    <li class="py-5 flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8">
+                        <div>
+                            <h4 class="font-serif text-lg font-medium text-navy">Connect Hub</h4>
+                            <p class="text-navy/80 text-sm md:text-base leading-relaxed">A software engineering project focused on building an application.</p>
+                        </div>
+                        <a href="https://github.com/mirollawa2l/Connect-Hub" target="_blank" rel="noopener noreferrer" class="self-start md:self-auto shrink-0 text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
+                    </li>
+                </ul>
             </div>
 
             <div class="mt-16 text-center reveal">
@@ -318,11 +398,11 @@
                 <div class="timeline-node mb-16 flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
                     <div class="timeline-dot"></div>
                     <div class="md:w-5/12 text-left md:text-right mb-2 md:mb-0 pr-0 md:pr-8">
-                        <h4 class="font-serif text-xl font-medium text-navy">AU Robotics</h4>
-                        <span class="text-sm font-sans text-muted">Robotics / Hardware</span>
+                        <h4 class="font-serif text-xl font-medium text-navy">Son of the Thunder Scouts &amp; Girl Guides</h4>
+                        <span class="text-sm font-sans text-muted">Leadership &amp; Community (2014–present)</span>
                     </div>
                     <div class="md:w-5/12 pl-0 md:pl-8 text-left text-navy/80 leading-relaxed font-sans text-sm md:text-base">
-                        <span class="font-medium text-accent">Theme:</span> Making things and learning that software doesn't exist in isolation.
+                        <span class="font-medium text-accent">Focus:</span> Leading and mentoring members aged 13–17, delivering sessions on leadership, teamwork, and communication, and supporting the group's administration and finances.
                     </div>
                 </div>
 
@@ -330,11 +410,11 @@
                 <div class="timeline-node mb-16 flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
                     <div class="timeline-dot"></div>
                     <div class="md:w-5/12 md:order-2 text-left mb-2 md:mb-0 pl-0 md:pl-8">
-                        <h4 class="font-serif text-xl font-medium text-navy">Engineering Center & Math TA</h4>
-                        <span class="text-sm font-sans text-muted">Teaching (2022–2025)</span>
+                        <h4 class="font-serif text-xl font-medium text-navy">AU Robotics</h4>
+                        <span class="text-sm font-sans text-muted">Robotics / Hardware</span>
                     </div>
                     <div class="md:w-5/12 md:order-1 pr-0 md:pr-8 text-left md:text-right text-navy/80 leading-relaxed font-sans text-sm md:text-base">
-                        <span class="font-medium text-accent">Focus:</span> Supported students as a math teaching assistant and introduced younger learners to computing concepts, Scratch, and introductory machine learning.
+                        <span class="font-medium text-accent">Theme:</span> Making things and learning that software doesn't exist in isolation.
                     </div>
                 </div>
 
@@ -342,11 +422,11 @@
                 <div class="timeline-node mb-16 flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
                     <div class="timeline-dot"></div>
                     <div class="md:w-5/12 text-left md:text-right mb-2 md:mb-0 pr-0 md:pr-8">
-                        <h4 class="font-serif text-xl font-medium text-navy">Mind Cloud Traineeship</h4>
-                        <span class="text-sm font-sans text-muted">Software Engineering (2024–2025)</span>
+                        <h4 class="font-serif text-xl font-medium text-navy">Engineering Center &amp; Math TA</h4>
+                        <span class="text-sm font-sans text-muted">Teaching (2022–2025)</span>
                     </div>
                     <div class="md:w-5/12 pl-0 md:pl-8 text-left text-navy/80 leading-relaxed font-sans text-sm md:text-base">
-                        <span class="font-medium text-accent">Theme:</span> Moving from individual pieces of code toward building complete software systems.
+                        <span class="font-medium text-accent">Focus:</span> Supported students as a math teaching assistant and introduced younger learners to computing concepts, Scratch, and introductory machine learning.
                     </div>
                 </div>
 
@@ -354,23 +434,47 @@
                 <div class="timeline-node mb-16 flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
                     <div class="timeline-dot"></div>
                     <div class="md:w-5/12 md:order-2 text-left mb-2 md:mb-0 pl-0 md:pl-8">
-                        <h4 class="font-serif text-xl font-medium text-navy">IEEE SSCS AI Engineering</h4>
-                        <span class="text-sm font-sans text-muted">AI Engineering (2026)</span>
+                        <h4 class="font-serif text-xl font-medium text-navy">AI Training, WE (Telecom Egypt)</h4>
+                        <span class="text-sm font-sans text-muted">AI &amp; Machine Learning (Jan–Feb 2024)</span>
                     </div>
                     <div class="md:w-5/12 md:order-1 pr-0 md:pr-8 text-left md:text-right text-navy/80 leading-relaxed font-sans text-sm md:text-base">
-                        <span class="font-medium text-accent">Focus:</span> Developing practical foundations in AI engineering, machine learning, NLP, and computer vision through technical training and projects.
+                        <span class="font-medium text-accent">Focus:</span> Foundational training in machine learning and AI, covering data-driven problem solving and basic predictive modeling.
                     </div>
                 </div>
 
                 <!-- Node 5 -->
+                <div class="timeline-node mb-16 flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
+                    <div class="timeline-dot"></div>
+                    <div class="md:w-5/12 text-left md:text-right mb-2 md:mb-0 pr-0 md:pr-8">
+                        <h4 class="font-serif text-xl font-medium text-navy">Software Engineer Trainee, Mind Cloud</h4>
+                        <span class="text-sm font-sans text-muted">AI, Embedded &amp; Software (Jul 2024 – Jan 2025)</span>
+                    </div>
+                    <div class="md:w-5/12 pl-0 md:pl-8 text-left text-navy/80 leading-relaxed font-sans text-sm md:text-base">
+                        <span class="font-medium text-accent">Focus:</span> Hands-on training through a smart home system with facial recognition-based access control, PCB design, and microcontroller communication.
+                    </div>
+                </div>
+
+                <!-- Node 6 -->
+                <div class="timeline-node mb-16 flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
+                    <div class="timeline-dot"></div>
+                    <div class="md:w-5/12 md:order-2 text-left mb-2 md:mb-0 pl-0 md:pl-8">
+                        <h4 class="font-serif text-xl font-medium text-navy">Head of Organization &amp; Logistics, SMU</h4>
+                        <span class="text-sm font-sans text-muted">Student Leadership (2024–present)</span>
+                    </div>
+                    <div class="md:w-5/12 md:order-1 pr-0 md:pr-8 text-left md:text-right text-navy/80 leading-relaxed font-sans text-sm md:text-base">
+                        <span class="font-medium text-accent">Focus:</span> Leading planning, logistics, scheduling, and team operations for large-scale university events, after being promoted to head of the committee.
+                    </div>
+                </div>
+
+                <!-- Node 7 -->
                 <div class="timeline-node flex flex-col md:flex-row md:justify-between items-start md:items-center w-full reveal pl-12 md:pl-0">
                     <div class="timeline-dot"></div>
                     <div class="md:w-5/12 text-left md:text-right mb-2 md:mb-0 pr-0 md:pr-8">
-                        <h4 class="font-serif text-xl font-medium text-navy">SMU & Scouts</h4>
-                        <span class="text-sm font-sans text-muted">Leadership & Community (2015–present)</span>
+                        <h4 class="font-serif text-xl font-medium text-navy">AI Engineer, IEEE SSCS</h4>
+                        <span class="text-sm font-sans text-muted">AI Engineering (Jan 2026 – present)</span>
                     </div>
                     <div class="md:w-5/12 pl-0 md:pl-8 text-left text-navy/80 leading-relaxed font-sans text-sm md:text-base">
-                        <span class="font-medium text-accent">Focus:</span> Building leadership, communication, planning, and mentoring skills through Scouts and student activities.
+                        <span class="font-medium text-accent">Focus:</span> Contributing to applied machine learning projects, from data preprocessing to model training and evaluation, and turning ML concepts into practical implementations with the team.
                     </div>
                 </div>
 
@@ -408,57 +512,106 @@
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-y-14">
                 <!-- Skill Category 1 -->
                 <div class="reveal">
-                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">AI / Machine Learning</h3>
+                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Machine &amp; Deep Learning</h3>
                     <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
-                        <li>Python</li>
                         <li>PyTorch</li>
-                        <li>scikit-learn</li>
-                        <li>Transformers</li>
-                        <li>NLP</li>
-                        <li>Computer Vision</li>
-                        <li>LLMs</li>
+                        <li>Scikit-learn</li>
+                        <li>NumPy, Pandas &amp; Matplotlib</li>
+                        <li>Classical ML &amp; Deep Learning</li>
+                        <li>Model Evaluation</li>
+                        <li>Feature Engineering</li>
+                        <li>Data Augmentation</li>
                     </ul>
                 </div>
-                
+
                 <!-- Skill Category 2 -->
                 <div class="reveal" style="transition-delay: 0.1s;">
-                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Backend / Software</h3>
+                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">NLP &amp; LLMs</h3>
                     <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
-                        <li>Java</li>
-                        <li>C/C++</li>
-                        <li>SQL & Databases</li>
-                        <li>OOP & Design Patterns</li>
-                        <li>Data Structures & Algorithms</li>
-                        <li>API Development</li>
-                        <li>Backend Engineering</li>
+                        <li>Transformers</li>
+                        <li>Attention Mechanisms</li>
+                        <li>Sequence-to-Sequence Models</li>
+                        <li>Fine-Tuning</li>
+                        <li>LLM Alignment</li>
                     </ul>
                 </div>
 
                 <!-- Skill Category 3 -->
                 <div class="reveal" style="transition-delay: 0.2s;">
-                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Web</h3>
+                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Computer Vision</h3>
                     <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
-                        <li>HTML & CSS</li>
-                        <li>JavaScript</li>
-                        <li>Git & GitHub</li>
-                        <li>Streamlit</li>
+                        <li>Convolutional Neural Networks</li>
+                        <li>Transfer Learning</li>
+                        <li>Image Classification</li>
                     </ul>
                 </div>
 
                 <!-- Skill Category 4 -->
-                <div class="reveal" style="transition-delay: 0.3s;">
-                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Engineering</h3>
+                <div class="reveal">
+                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Software Engineering</h3>
                     <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
-                        <li>Arduino</li>
-                        <li>Embedded Systems</li>
-                        <li>Robotics</li>
-                        <li>MATLAB & VHDL</li>
-                        <li>Linux & Bash</li>
+                        <li>Data Structures &amp; Algorithms</li>
+                        <li>OOP &amp; Design Patterns</li>
+                        <li>SOLID Principles</li>
+                        <li>SQL &amp; Databases</li>
+                        <li>Testing &amp; Debugging</li>
                     </ul>
                 </div>
+
+                <!-- Skill Category 5 -->
+                <div class="reveal" style="transition-delay: 0.1s;">
+                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Languages &amp; Tools</h3>
+                    <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
+                        <li>Python</li>
+                        <li>C, C++ &amp; Java</li>
+                        <li>Git &amp; Docker</li>
+                        <li>Linux</li>
+                        <li>Jupyter &amp; Google Colab</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Category 6 -->
+                <div class="reveal" style="transition-delay: 0.2s;">
+                    <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">Embedded Systems</h3>
+                    <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
+                        <li>Arduino &amp; ATmega</li>
+                        <li>ESP Microcontrollers</li>
+                        <li>Circuit Design &amp; Simulation</li>
+                        <li>Proteus, Multisim, EasyEDA &amp; Tinkercad</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Courses & certificates -->
+            <div id="certificates" class="mt-24 reveal">
+                <h2 class="font-serif text-3xl md:text-4xl mb-8 text-navy text-center">Courses &amp; certificates</h2>
+                <ul class="border-y border-borderLight divide-y divide-borderLight">
+                    <li class="py-6 flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8">
+                        <div>
+                            <h3 class="font-serif text-xl font-medium text-navy">Deep Learning Specialization</h3>
+                            <p class="text-sm text-muted mt-1">DeepLearning.AI (Coursera), 2026</p>
+                            <p class="text-navy/80 text-sm md:text-base leading-relaxed mt-2">First 3 courses completed: Neural Networks and Deep Learning; Improving Deep Neural Networks; Structuring Machine Learning Projects.</p>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1rRE7YEzSQbPDEnZju1YPXFNfmpbgDKDW" target="_blank" rel="noopener noreferrer" class="self-start md:self-auto shrink-0 text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Certificates</a>
+                    </li>
+                    <li class="py-6 flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8">
+                        <div>
+                            <h3 class="font-serif text-xl font-medium text-navy">Machine Learning Specialization</h3>
+                            <p class="text-sm text-muted mt-1">DeepLearning.AI and Stanford University (Coursera), 2026</p>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1RabnpLPuUTFf3ijvXv9isd4v5szldm8L" target="_blank" rel="noopener noreferrer" class="self-start md:self-auto shrink-0 text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Certificates</a>
+                    </li>
+                    <li class="py-6 flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8">
+                        <div>
+                            <h3 class="font-serif text-xl font-medium text-navy">Develop Generative AI Applications: Get Started</h3>
+                            <p class="text-sm text-muted mt-1">IBM (Coursera), 2026</p>
+                        </div>
+                        <a href="https://drive.google.com/drive/folders/1iPg8MYYaaGaGTlDjV6tZu9Vzj6Mqimjk" target="_blank" rel="noopener noreferrer" class="self-start md:self-auto shrink-0 text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Certificate</a>
+                    </li>
+                </ul>
             </div>
         </div>
     </section>
@@ -503,7 +656,7 @@
     <footer class="py-10 px-6 bg-white border-t border-borderLight text-center">
         <div class="max-w-4xl mx-auto">
             <p class="font-serif font-medium text-navy text-lg mb-2">Mirolla Wael</p>
-            <p class="font-sans text-sm text-muted mb-4">Computer Engineering Student • AI & Backend Engineering</p>
+            <p class="font-sans text-sm text-muted mb-4">AI/ML Engineer • Computer &amp; Communications Engineer</p>
             <p class="font-serif italic text-accent mb-8">Learning. Building. Becoming.</p>
             
             <p class="font-sans text-xs text-muted/70">
