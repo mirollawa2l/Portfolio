@@ -178,7 +178,7 @@
                     AI/ML Engineer • Lifelong Learner
                 </p>
                 <p class="font-sans text-base md:text-lg leading-relaxed text-navy mb-10 max-w-lg">
-                    I'm a Computer and Communication Engineering student at Alexandria University, graduating in 2027. I work hands-on with deep learning, computer vision, NLP, and LLM fine-tuning, and I'm looking for AI and ML engineer roles.
+                    I'm a Computer and Communication Engineering student at Alexandria University, graduating in 2027. I work on Arabic NLP, LLM fine-tuning, and computer vision, with a focus on careful evaluation, and I'm looking for AI/ML engineering and R&amp;D roles.
                 </p>
                 <div class="flex flex-wrap gap-4">
                     <a href="#work" class="px-8 py-3 bg-navy text-warm rounded-full font-medium hover:bg-accent transition-colors duration-300">Explore my work</a>
@@ -198,7 +198,7 @@
             
             <div class="prose prose-lg text-navy font-sans leading-relaxed space-y-6 md:text-lg">
                 <p>
-                    I'm a senior Computer and Communication Engineering student at Alexandria University, expected to graduate in 2027. I specialize in artificial intelligence and machine learning, especially deep learning, computer vision, and NLP, on top of solid computer engineering foundations.
+                    I'm a senior Computer and Communication Engineering student at Alexandria University, expected to graduate in 2027. I specialize in artificial intelligence and machine learning, especially NLP, LLMs, and computer vision. I like applied research: comparing approaches fairly, measuring them properly, and turning the best one into something that works.
                 </p>
                 <p>
                     But engineering is only one part of who I am.
@@ -274,16 +274,50 @@
                         </div>
                         <p class="text-xs text-muted">Measured on a 2,200-SMS evaluation set.</p>
                     </dl>
+                    <div class="md:col-span-12 border-t border-borderLight pt-6">
+                        <p class="text-sm font-medium text-navy mb-4">How a message becomes a record</p>
+                        <ol class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 text-sm">
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">1. Arabic SMS</span>
+                                <span class="text-navy/80">Raw message text</span>
+                            </li>
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">2. AraBERT gate</span>
+                                <span class="text-navy/80">Is it a transaction?</span>
+                            </li>
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">3. MARBERT encoder</span>
+                                <span class="text-navy/80">Shared by three heads</span>
+                            </li>
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">4. Structured record</span>
+                                <span class="text-navy/80">Fields, transaction type, channel</span>
+                            </li>
+                        </ol>
+                    </div>
                 </div>
 
                 <!-- Project 2: LLM Fine-Tuning &amp; Alignment for Python Code Generation -->
                 <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow">
-                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
-                        <span class="text-muted/50 font-medium text-sm tracking-wide">LLM FINE-TUNING</span>
+                    <div class="w-full min-h-[13rem] bg-[#e2e0db]/40 rounded-xl mb-6 p-5 flex flex-col justify-center">
+                        <ol class="space-y-3 text-sm">
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">Base model</span>
+                                <span class="text-navy/80">Qwen2-1.5B-Instruct</span>
+                            </li>
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">SFT with 4-bit QLoRA</span>
+                                <span class="text-navy/80">2,500 instruction samples, 1.2% of parameters trained</span>
+                            </li>
+                            <li class="border-l-2 border-accent pl-4">
+                                <span class="block font-medium text-navy">DPO alignment</span>
+                                <span class="text-navy/80">1,016 preference pairs, four β values compared</span>
+                            </li>
+                        </ol>
                     </div>
                     <h3 class="font-serif text-2xl font-medium mb-3 text-navy">LLM Fine-Tuning &amp; Alignment for Python Code Generation</h3>
                     <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        Implemented SFT, QLoRA, and DPO workflows with PyTorch and Hugging Face, trained on instruction and preference datasets, and compared the performance trade-offs of each strategy.
+                        Fine-tuned an open-source LLM for Python code generation, then aligned it with DPO. I chose β = 0.5 for its stable reward margin and compared both models on coding and safety prompts.
                     </p>
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">PyTorch</span>
@@ -297,12 +331,23 @@
 
                 <!-- Project 3: French-to-English Neural Machine Translation -->
                 <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow" style="transition-delay: 0.1s;">
-                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
-                        <span class="text-muted/50 font-medium text-sm tracking-wide">NEURAL MACHINE TRANSLATION</span>
+                    <div class="w-full min-h-[13rem] bg-[#e2e0db]/40 rounded-xl mb-6 p-5 flex flex-col justify-center">
+                        <p class="text-sm font-medium text-navy mb-4">SacreBLEU on the test set</p>
+                        <dl class="space-y-3 text-sm">
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">Bi-LSTM + attention</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 1.000)" aria-hidden="true"></span><span class="text-navy font-medium">56.8</span></dd>
+                            </div>
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">Transformer</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 0.405)" aria-hidden="true"></span><span class="text-navy font-medium">23.0</span></dd>
+                            </div>
+                        </dl>
+                        <p class="text-xs text-muted mt-4">The Transformer was much smaller: model width 32, against an LSTM hidden size of 512.</p>
                     </div>
                     <h3 class="font-serif text-2xl font-medium mb-3 text-navy">French-to-English Neural Machine Translation</h3>
                     <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        Built and compared a Transformer and an attention-based LSTM, covering the full pipeline: tokenization, preprocessing, beam search decoding, attention visualization, and SacreBLEU evaluation.
+                        Wrote a Transformer from scratch, including multi-head attention, and a bidirectional LSTM with Bahdanau attention. Compared them with beam search, attention heatmaps, and SacreBLEU.
                     </p>
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
@@ -315,12 +360,27 @@
 
                 <!-- Project 4: Pet Face Classification using CNN -->
                 <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow">
-                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
-                        <span class="text-muted/50 font-medium text-sm tracking-wide">PET FACE CLASSIFICATION</span>
+                    <div class="w-full min-h-[13rem] bg-[#e2e0db]/40 rounded-xl mb-6 p-5 flex flex-col justify-center">
+                        <p class="text-sm font-medium text-navy mb-4">Best test accuracy, 4 classes</p>
+                        <dl class="space-y-3 text-sm">
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">Transfer learning</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 1.000)" aria-hidden="true"></span><span class="text-navy font-medium">52.6%</span></dd>
+                            </div>
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">From scratch</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 0.700)" aria-hidden="true"></span><span class="text-navy font-medium">36.8%</span></dd>
+                            </div>
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">Random guess</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 0.476)" aria-hidden="true"></span><span class="text-navy font-medium">25.0%</span></dd>
+                            </div>
+                        </dl>
+                        <p class="text-xs text-muted mt-4">1,000 training images and a small 38-image test set.</p>
                     </div>
                     <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Pet Face Classification using CNN</h3>
                     <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        Trained five CNN architectures from scratch to classify pet facial expressions, then benchmarked them against fine-tuned pre-trained networks. Fine-tuning reached the peak test accuracy of 52.6%.
+                        Implemented five CNN architectures from scratch to classify pet facial expressions, then benchmarked them against pre-trained networks. With so little data, transfer learning gave the clear gain.
                     </p>
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
@@ -334,12 +394,27 @@
 
                 <!-- Project 5: Smart Irrigation App -->
                 <div class="project-card group reveal bg-white rounded-2xl p-6 border border-borderLight shadow-sm hover:shadow-md transition-shadow" style="transition-delay: 0.1s;">
-                    <div class="w-full h-48 bg-[#e2e0db]/40 rounded-xl mb-6 overflow-hidden flex items-center justify-center">
-                        <span class="text-muted/50 font-medium text-sm tracking-wide">SMART IRRIGATION</span>
+                    <div class="w-full min-h-[13rem] bg-[#e2e0db]/40 rounded-xl mb-6 p-5 flex flex-col justify-center">
+                        <p class="text-sm font-medium text-navy mb-4">Balanced accuracy on the test set</p>
+                        <dl class="space-y-3 text-sm">
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">XGBoost</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 1.000)" aria-hidden="true"></span><span class="text-navy font-medium">0.964</span></dd>
+                            </div>
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">Random Forest</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 0.992)" aria-hidden="true"></span><span class="text-navy font-medium">0.957</span></dd>
+                            </div>
+                            <div class="grid grid-cols-[8.5rem_1fr] items-center gap-3">
+                                <dt class="text-navy/80">Logistic Regression</dt>
+                                <dd class="flex items-center gap-2"><span class="h-3 shrink-0 rounded-r bg-accent" style="width:calc((100% - 3.5rem) * 0.808)" aria-hidden="true"></span><span class="text-navy font-medium">0.779</span></dd>
+                            </div>
+                        </dl>
+                        <p class="text-xs text-muted mt-4">126,000 test records.</p>
                     </div>
                     <h3 class="font-serif text-2xl font-medium mb-3 text-navy">Smart Irrigation App</h3>
                     <p class="text-navy/80 text-sm md:text-base leading-relaxed mb-6 min-h-[6rem]">
-                        An end-to-end Streamlit app that predicts irrigation needs (low, medium, or high) from soil and environmental data. Compared Logistic Regression, Random Forest, and XGBoost, then deployed XGBoost for real-time inference.
+                        An end-to-end Streamlit app that predicts irrigation needs (low, medium, or high) from soil and environmental data. XGBoost performed best of three models and runs the app's real-time predictions.
                     </p>
                     <div class="flex flex-wrap gap-2 mb-6">
                         <span class="px-3 py-1 bg-warm border border-borderLight rounded-full text-xs font-medium text-muted">Python</span>
@@ -365,7 +440,7 @@
                     <li class="py-5 flex flex-col md:flex-row md:items-baseline md:justify-between gap-2 md:gap-8">
                         <div>
                             <h4 class="font-serif text-lg font-medium text-navy">Connect Hub</h4>
-                            <p class="text-navy/80 text-sm md:text-base leading-relaxed">A software engineering project focused on building an application.</p>
+                            <p class="text-navy/80 text-sm md:text-base leading-relaxed">A Java Swing social network with posts, stories, friends, groups, chat, and notifications, built with design patterns such as Observer, Factory, and Decorator.</p>
                         </div>
                         <a href="https://github.com/mirollawa2l/Connect-Hub" target="_blank" rel="noopener noreferrer" class="self-start md:self-auto shrink-0 text-sm font-medium text-accent hover:text-navy transition-colors link-underline">View Repository</a>
                     </li>
@@ -521,7 +596,7 @@
                         <li>Scikit-learn</li>
                         <li>NumPy, Pandas &amp; Matplotlib</li>
                         <li>Classical ML &amp; Deep Learning</li>
-                        <li>Model Evaluation</li>
+                        <li>Benchmarking &amp; Statistical Evaluation</li>
                         <li>Feature Engineering</li>
                         <li>Data Augmentation</li>
                     </ul>
@@ -531,11 +606,12 @@
                 <div class="reveal" style="transition-delay: 0.1s;">
                     <h3 class="font-serif text-xl font-medium text-navy mb-6 border-b border-borderLight pb-2">NLP &amp; LLMs</h3>
                     <ul class="space-y-3 font-sans text-navy/80 text-sm md:text-base">
-                        <li>Transformers</li>
+                        <li>Hugging Face Transformers, TRL &amp; PEFT</li>
+                        <li>AraBERT &amp; MARBERT</li>
                         <li>Attention Mechanisms</li>
                         <li>Sequence-to-Sequence Models</li>
-                        <li>Fine-Tuning</li>
-                        <li>LLM Alignment</li>
+                        <li>LLM Fine-Tuning (SFT, QLoRA)</li>
+                        <li>LLM Alignment (DPO)</li>
                     </ul>
                 </div>
 
